@@ -61,6 +61,5 @@
 </table>
 
 ## Hobbies
-- Cycling
-- Soccer
-- Solo Travel
+
+<img src="assets/hobbies.svg" alt="Cycling / Soccer / Solo Travel" width="100%">

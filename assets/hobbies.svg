@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="156" viewBox="0 0 720 156">
+  <title>Cycling / Soccer / Solo Travel</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#273960"/>
+      <stop offset="1" stop-color="#1a1b2b"/>
+    </linearGradient>
+    <linearGradient id="field" x2="0" y2="1">
+      <stop stop-color="#1c454c"/>
+      <stop offset="1" stop-color="#1a1b2b"/>
+    </linearGradient>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#493660"/>
+      <stop offset="1" stop-color="#1a1b2b"/>
+    </linearGradient>
+    <path id="cloud" d="M0 0h32a7 7 0 0 0-10-6A10 10 0 0 0 4-4a5 5 0 0 0-4 4"/>
+  </defs>
+
+  <!-- Mountain pass -->
+  <rect width="232" height="156" rx="14" fill="url(#sky)"/>
+  <circle cx="176" cy="35" r="16" fill="#ffd89a"/>
+  <use href="#cloud" x="28" y="36" fill="#7496d4"/>
+  <path d="M0 75 52 39l55 42 69-26 22-16 34 27v32H0Z" fill="#405d97"/>
+  <path d="m34 52 18-13 19 15-15-6-6 5-3-5zM184 49l14-10 15 12-14-5-4 3-3-3z" fill="#adceff"/>
+  <path d="M0 68q51 3 100 22l132-28v42H0Z" fill="#283d6c"/>
+  <path d="M0 95q50-22 105-10t127-5v32H0Z" fill="#1d2541"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke="#eef5ff" stroke-width="4">
+      <circle cx="83" cy="77" r="19"/>
+      <circle cx="149" cy="77" r="19"/>
+    </g>
+    <path d="M83 77l21-29h33l-20 29H83l21-29 13 29m17-38 15 38" stroke="#75caff" stroke-width="5"/>
+    <path d="m104 48-4-10m-8 0h15m27 1h12a6 6 0 0 1 0 12h-1" stroke="#eef5ff" stroke-width="4"/>
+    <path d="m117 77 6 8h5" stroke="#eef5ff" stroke-width="3"/>
+  </g>
+
+  <!-- Soccer pitch -->
+  <g transform="translate(244)">
+    <rect width="232" height="156" rx="14" fill="url(#field)"/>
+    <path d="M0 71h232v41H0z" fill="#205453"/>
+    <path d="M44 71h31l-20 41H8zm113 0h31l36 41h-47z" fill="#25615b"/>
+    <path d="M0 95h232M27 71v-9m178 9v-9" stroke="#71cbb1" stroke-width="2" opacity=".65"/>
+    <path d="M27 66V33l16 6-16 6m178 21V33l-16 6 16 6" stroke="#87ecd0" stroke-width="2.5" stroke-linejoin="round" fill="#87ecd0"/>
+    <ellipse cx="116" cy="98" rx="42" ry="5" fill="#15283a"/>
+    <g transform="translate(116 60)">
+      <circle r="37" fill="#e0fff6" stroke="#a0f4db" stroke-width="3"/>
+      <path d="M0-12V-28M12-3l16-5M7 10l10 14M-7 10l-10 14M-12-3l-16-5" fill="none" stroke="#226363" stroke-width="3"/>
+      <path fill="#173444" d="M0-14 14-4 9 12H-9L-14-4Z
+        M-13-34Q0-39 13-34L9-27H-9Z
+        M28-24Q37-14 37 1L29 0 23-17Z
+        M31 20Q24 32 10 36L9 27 24 17Z
+        M-31 20Q-24 32-10 36L-9 27-24 17Z
+        M-28-24Q-37-14-37 1L-29 0-23-17Z"/>
+    </g>
+  </g>
+
+  <!-- Flight path -->
+  <g transform="translate(488)">
+    <rect width="232" height="156" rx="14" fill="url(#dusk)"/>
+    <circle cx="54" cy="46" r="22" fill="#ffb586"/>
+    <use href="#cloud" x="20" y="64" fill="#a37bb6"/>
+    <use href="#cloud" x="177" y="71" fill="#a37bb6"/>
+    <path d="M12 88c25 19 71 2 56-13-13-12-25 26 14 18q16-4 28-14" fill="none" stroke="#ffc6a5" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+    <g transform="translate(131 54) rotate(-32)">
+      <path d="M-42-4-54-21h10l17 13h15l-17-34h12L12-8h24q16 0 16 8T36 8H12l-29 34h-12l17-34h-15l-17 13h-10L-42 4Z" fill="#fff0dc" stroke="#fff0dc" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-26 3h62q8 0 14-3-2 8-14 8H12l-29 34h-12l17-34h-15z" fill="#ffbc9b"/>
+    </g>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" fill="#f4f6ff">
+    <text x="116" y="141">Cycling</text>
+    <text x="360" y="141">Soccer</text>
+    <text x="604" y="141">Solo Travel</text>
+  </g>
+</svg>
