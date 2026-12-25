@@ -1,7 +1,7 @@
 <h1 align="center">KabutoEbi</h1>
 
 <h3 align="center">
-  student at a college of National Institute of Technology<br>
+  Student at a college of National Institute of Technology<br>
   Competitive programming in <strong>C++</strong> / App dev with <strong>Flutter</strong>
 </h3>
 
