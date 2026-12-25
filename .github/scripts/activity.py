@@ -36,19 +36,28 @@ def fetch_card(name, expected_title):
             external_url = "url(" in value.lower() and not value.startswith("url(#")
             if key.lower().startswith("on") or "href" in key or external_url:
                 raise ValueError(f"Unexpected SVG attribute: {key}")
-    return card
+    # Individual rounded backgrounds would leave gaps at the chart junctions.
+    group = card.find(f"{{{SVG}}}g")
+    background = group.find(f"{{{SVG}}}rect") if group is not None else None
+    if background is None or background.get("height") != "99%":
+        raise ValueError(f"Missing card background for {name}")
+    group.remove(background)
+    return card, background.attrib["fill"]
 
 
 def main():
-    image = ET.Element("svg", width="700", height="414", viewBox="0 0 700 414")
+    image = ET.Element("svg", width="700", height="406", viewBox="0 0 700 406")
     image.set("font-family", "Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif")
     ET.SubElement(image, "title").text = "KabutoEbi · GitHub activity and top languages"
+    background = ET.SubElement(image, "rect", width="100%", height="100%", rx="5")
     for name, title, x, y, width, height in [
         ("profile-details", "KabutoEbi", 0, 0, 700, 200),
-        ("repos-per-language", "Top Languages by Repo", 0, 212, 344, 202),
-        ("most-commit-language", "Top Languages by Commit", 356, 212, 344, 202),
+        ("repos-per-language", "Top Languages by Repo", 0, 200, 350, 206),
+        ("most-commit-language", "Top Languages by Commit", 350, 200, 350, 206),
     ]:
-        card = fetch_card(name, title)
+        card, color = fetch_card(name, title)
+        if y == 0:
+            background.set("fill", color)
         card.attrib.update(x=str(x), y=str(y), width=str(width), height=str(height))
         image.append(card)
 
