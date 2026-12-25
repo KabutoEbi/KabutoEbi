@@ -4,9 +4,44 @@ Outside of coding, I enjoy road cycling, soccer, and solo travel.
 
 [Personal website ↗](https://kabutowebi.vercel.app/) · [All repositories ↗](https://github.com/KabutoEbi?tab=repositories)
 
-## Tech & tools
+## Skills
 
-[![C++, Flutter, JavaScript, TypeScript, React, Firebase, Unity, Git, and GitHub](https://skillicons.dev/icons?i=cpp,flutter,js,ts,react,firebase,unity,git,github)](https://skillicons.dev)
+<table>
+  <tr>
+    <td width="36%"><strong>Languages</strong></td>
+    <td width="64%">
+      <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="36" height="36">
+      <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="36" height="36">
+      <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="36" height="36">
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Web &amp; Mobile</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="36" height="36">
+      <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="36" height="36">
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="36" height="36">
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Game Dev</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=unity" alt="Unity" title="Unity" width="36" height="36">
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Dev Tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="36" height="36">
+      <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="36" height="36">
+    </td>
+  </tr>
+</table>
 
 ## GitHub activity
 
