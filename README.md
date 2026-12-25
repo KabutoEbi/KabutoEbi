@@ -61,5 +61,6 @@
 </table>
 
 ## Hobbies
-
-<h3 align="center">Road cycling / Soccer / Solo travel</h3>
+- Cycling
+- Soccer
+- Solo Travel
