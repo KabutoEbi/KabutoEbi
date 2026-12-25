@@ -5,7 +5,10 @@
   Competitive programming in <strong>C++</strong> / App dev with <strong>Flutter</strong>
 </h3>
 
-[Personal website ↗](https://kabutowebi.vercel.app/) · [All repositories ↗](https://github.com/KabutoEbi?tab=repositories)
+<p align="center">
+  <a href="https://kabutowebi.vercel.app/"><img src="assets/website.svg" alt="Personal website" width="142"></a>
+  <a href="https://github.com/KabutoEbi?tab=repositories"><img src="assets/repositories.svg" alt="All repositories" width="142"></a>
+</p>
 
 ## GitHub activity
 
