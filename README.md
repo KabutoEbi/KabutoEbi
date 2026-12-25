@@ -4,6 +4,15 @@ Outside of coding, I enjoy road cycling, soccer, and solo travel.
 
 [Personal website ↗](https://kabutowebi.vercel.app/) · [All repositories ↗](https://github.com/KabutoEbi?tab=repositories)
 
+## GitHub activity
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KabutoEbi&amp;theme=tokyonight" alt="KabutoEbi's GitHub contribution history" width="100%">
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KabutoEbi&amp;theme=tokyonight" alt="Top languages by repository count" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KabutoEbi&amp;theme=tokyonight" alt="Top languages by commit count" width="49%">
+</p>
+
 ## Skills
 
 <table>
@@ -44,12 +53,3 @@ Outside of coding, I enjoy road cycling, soccer, and solo travel.
     </td>
   </tr>
 </table>
-
-## GitHub activity
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KabutoEbi&amp;theme=tokyonight" alt="KabutoEbi's GitHub contribution history" width="100%">
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KabutoEbi&amp;theme=tokyonight" alt="Top languages by repository count" width="49%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KabutoEbi&amp;theme=tokyonight" alt="Top languages by commit count" width="49%">
-</p>
