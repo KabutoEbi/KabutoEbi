@@ -1,19 +1,8 @@
 I'm **KabutoEbi**, a student at a college of technology. I use **C++** in programming contests and build apps with **Flutter**.
 
-Outside of coding, I enjoy road cycling, soccer, and traveling solo.
+Outside of coding, I enjoy road cycling, soccer, and solo travel.
 
 [Personal website ↗](https://kabutowebi.vercel.app/) · [All repositories ↗](https://github.com/KabutoEbi?tab=repositories)
-
-## Selected projects
-
-[**Morse Light**](https://github.com/KabutoEbi/morse-code) · Flutter<br>
-Send Morse code with your phone’s flashlight and decode it with another phone’s camera.
-
-[**Git Kusa**](https://github.com/KabutoEbi/git-kusa) · Swift<br>
-See your GitHub contribution graph on your Mac desktop.
-
-[**EBIBLIO**](https://github.com/KabutoEbi/EBIBLIO) · JavaScript<br>
-A personal website where I keep track of what I’ve read.
 
 ## Tech & tools
 
