@@ -12,12 +12,7 @@
 
 <h2 align="center">GitHub activity</h2>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KabutoEbi&amp;theme=tokyonight" alt="KabutoEbi's GitHub contribution history" width="100%">
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KabutoEbi&amp;theme=tokyonight" alt="Top languages by repository count" width="49%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KabutoEbi&amp;theme=tokyonight" alt="Top languages by commit count" width="49%">
-</p>
+<img src="assets/activity.svg" alt="KabutoEbi's GitHub contribution history and top languages by repository and commit count" width="100%">
 
 <h2 align="center">Skills</h2>
 
