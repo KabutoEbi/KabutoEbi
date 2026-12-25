@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="224" height="56" viewBox="0 0 224 56">
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="82" viewBox="0 0 288 82">
   <title>Cycling / Soccer / Solo Travel</title>
-  <g transform="translate(-28 -8) scale(.54)">
+  <style>
+    text { fill: #24292f; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f0f6fc; }
+    }
+  </style>
+  <g transform="translate(-23 -8) scale(.54)">
     <g fill="none" stroke-linejoin="round" stroke-linecap="round">
       <g stroke="#5887d9" stroke-width="4">
         <circle cx="83" cy="77" r="19"/>
@@ -11,7 +17,7 @@
       <path d="m117 77 6 8h5" stroke="#5887d9" stroke-width="3"/>
     </g>
   </g>
-  <g transform="translate(116 28) scale(.6)">
+  <g transform="translate(140 28) scale(.6)">
     <circle r="37" fill="#e0fff6" stroke="#36b796" stroke-width="3"/>
     <path d="M0-12V-28M12-3l16-5M7 10l10 14M-7 10l-10 14M-12-3l-16-5" fill="none" stroke="#226363" stroke-width="3"/>
     <path fill="#173444" d="M0-14 14-4 9 12H-9L-14-4Z
@@ -21,8 +27,13 @@
       M-31 20Q-24 32-10 36L-9 27-24 17Z
       M-28-24Q-37-14-37 1L-29 0-23-17Z"/>
   </g>
-  <g transform="translate(198 28) rotate(-32) scale(.49)">
+  <g transform="translate(240 28) rotate(-32) scale(.49)">
     <path d="M-42-4-54-21h10l17 13h15l-17-34h12L12-8h24q16 0 16 8T36 8H12l-29 34h-12l17-34h-15l-17 13h-10L-42 4Z" fill="#ffc18a" stroke="#df7942" stroke-width="3" stroke-linejoin="round"/>
     <path d="M-26 3h62q8 0 14-3-2 8-14 8H12l-29 34h-12l17-34h-15z" fill="#ef8f58"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
+    <text x="40" y="74">Cycling</text>
+    <text x="140" y="74">Soccer</text>
+    <text x="240" y="74">Solo Travel</text>
   </g>
 </svg>
