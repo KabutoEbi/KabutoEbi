@@ -25,7 +25,7 @@
 <table>
   <tr>
     <td align="center" width="36%"><h3>Languages</h3></td>
-    <td align="center" width="64%">
+    <td align="left" width="64%">
       <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="40" height="40">
@@ -33,26 +33,26 @@
   </tr>
   <tr>
     <td align="center"><h3>Web&nbsp;&amp;&nbsp;Mobile</h3></td>
-    <td align="center">
+    <td align="left">
       <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="40" height="40">
     </td>
   </tr>
   <tr>
     <td align="center"><h3>Backend</h3></td>
-    <td align="center">
+    <td align="left">
       <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="40" height="40">
     </td>
   </tr>
   <tr>
     <td align="center"><h3>Game Dev</h3></td>
-    <td align="center">
+    <td align="left">
       <img src="https://skillicons.dev/icons?i=unity" alt="Unity" title="Unity" width="40" height="40">
     </td>
   </tr>
   <tr>
     <td align="center"><h3>Dev Tools</h3></td>
-    <td align="center">
+    <td align="left">
       <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="40" height="40">
