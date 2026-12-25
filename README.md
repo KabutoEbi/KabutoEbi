@@ -1,10 +1,10 @@
 <h1 align="center">KabutoEbi</h1>
 
-<p align="center">
+<h3 align="center">
   student at a college of National Institute of Technology<br>
-  Competitive programming in <strong>C++</strong> / App development with <strong>Flutter</strong><br>
+  Competitive programming in <strong>C++</strong> / App dev with <strong>Flutter</strong><br>
   Road cycling / Soccer / Solo travel
-</p>
+</h3>
 
 [Personal website ↗](https://kabutowebi.vercel.app/) · [All repositories ↗](https://github.com/KabutoEbi?tab=repositories)
 
