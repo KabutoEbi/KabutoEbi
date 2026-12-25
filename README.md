@@ -2,7 +2,7 @@
 
 student at a college of technology
 
-I use **C++** in programming contests and build apps with **Flutter**.
+Competitive programming in **C++** / App development with **Flutter**
 
 Outside of coding, I enjoy road cycling, soccer, and solo travel.
 
