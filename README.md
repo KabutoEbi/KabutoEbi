@@ -31,7 +31,7 @@
     </td>
   </tr>
   <tr>
-    <td><h3>Web &amp; Mobile</h3></td>
+    <td><h3>Web&nbsp;&amp;&nbsp;Mobile</h3></td>
     <td>
       <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="40" height="40">
