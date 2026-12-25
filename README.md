@@ -2,8 +2,7 @@
 
 <h3 align="center">
   student at a college of National Institute of Technology<br>
-  Competitive programming in <strong>C++</strong> / App dev with <strong>Flutter</strong><br>
-  Road cycling / Soccer / Solo travel
+  Competitive programming in <strong>C++</strong> / App dev with <strong>Flutter</strong>
 </h3>
 
 [Personal website ↗](https://kabutowebi.vercel.app/) · [All repositories ↗](https://github.com/KabutoEbi?tab=repositories)
@@ -57,3 +56,7 @@
     </td>
   </tr>
 </table>
+
+## Hobbies
+
+<h3 align="center">Road cycling / Soccer / Solo travel</h3>
