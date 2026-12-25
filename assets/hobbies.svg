@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="288" height="82" viewBox="0 0 288 82" color="#5085df">
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="116" viewBox="0 0 450 116" color="#5085df">
   <title>Cycling / Soccer / Solo Travel</title>
   <style>
     text { fill: #24292f; }
@@ -6,14 +6,14 @@
       text { fill: #f0f6fc; }
     }
   </style>
-  <g transform="translate(-23 -8) scale(.54)" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(75 42) scale(.88) translate(-116 -67)" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
     <circle cx="83" cy="77" r="19"/>
     <circle cx="149" cy="77" r="19"/>
     <path d="M83 77l21-29h33l-20 29H83l21-29 13 29m17-38 15 38" stroke-width="5"/>
     <path d="m104 48-4-10m-8 0h15m27 1h12a6 6 0 0 1 0 12h-1"/>
     <path d="m117 77 6 8h5" stroke-width="3"/>
   </g>
-  <g transform="translate(140 28) scale(.6)">
+  <g transform="translate(225 42) scale(.92)">
     <circle r="37" fill="none" stroke="currentColor" stroke-width="3"/>
     <path d="M0-12V-28M12-3l16-5M7 10l10 14M-7 10l-10 14M-12-3l-16-5" fill="none" stroke="currentColor" stroke-width="3"/>
     <path fill="currentColor" d="M0-14 14-4 9 12H-9L-14-4Z
@@ -23,12 +23,12 @@
       M-31 20Q-24 32-10 36L-9 27-24 17Z
       M-28-24Q-37-14-37 1L-29 0-23-17Z"/>
   </g>
-  <g transform="translate(240 28) rotate(-32) scale(.49)">
+  <g transform="translate(375 42) rotate(-32) scale(.76)">
     <path d="M-42-4-54-21h10l17 13h15l-17-34h12L12-8h24q16 0 16 8T36 8H12l-29 34h-12l17-34h-15l-17 13h-10L-42 4Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
   </g>
-  <g font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
-    <text x="40" y="74">Cycling</text>
-    <text x="140" y="74">Soccer</text>
-    <text x="240" y="74">Solo Travel</text>
+  <g font-family="Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle">
+    <text x="75" y="106">Cycling</text>
+    <text x="225" y="106">Soccer</text>
+    <text x="375" y="106">Solo Travel</text>
   </g>
 </svg>

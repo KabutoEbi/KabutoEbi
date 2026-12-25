@@ -10,7 +10,7 @@
   <a href="https://github.com/KabutoEbi?tab=repositories"><img src="assets/repositories.svg" alt="All repositories" width="142"></a>
 </p>
 
-## GitHub activity
+<h2 align="center">GitHub activity</h2>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KabutoEbi&amp;theme=tokyonight" alt="KabutoEbi's GitHub contribution history" width="100%">
 
@@ -19,39 +19,40 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KabutoEbi&amp;theme=tokyonight" alt="Top languages by commit count" width="49%">
 </p>
 
-## Skills
+<h2 align="center">Skills</h2>
 
+<div align="center">
 <table>
   <tr>
-    <td width="36%"><h3>Languages</h3></td>
-    <td width="64%">
+    <td align="center" width="36%"><h3>Languages</h3></td>
+    <td align="center" width="64%">
       <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="40" height="40">
     </td>
   </tr>
   <tr>
-    <td><h3>Web&nbsp;&amp;&nbsp;Mobile</h3></td>
-    <td>
+    <td align="center"><h3>Web&nbsp;&amp;&nbsp;Mobile</h3></td>
+    <td align="center">
       <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="40" height="40">
     </td>
   </tr>
   <tr>
-    <td><h3>Backend</h3></td>
-    <td>
+    <td align="center"><h3>Backend</h3></td>
+    <td align="center">
       <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="40" height="40">
     </td>
   </tr>
   <tr>
-    <td><h3>Game Dev</h3></td>
-    <td>
+    <td align="center"><h3>Game Dev</h3></td>
+    <td align="center">
       <img src="https://skillicons.dev/icons?i=unity" alt="Unity" title="Unity" width="40" height="40">
     </td>
   </tr>
   <tr>
-    <td><h3>Dev Tools</h3></td>
-    <td>
+    <td align="center"><h3>Dev Tools</h3></td>
+    <td align="center">
       <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
       <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="40" height="40">
@@ -59,7 +60,10 @@
     </td>
   </tr>
 </table>
+</div>
 
-## Hobbies
+<h2 align="center">Hobbies</h2>
 
-<img src="assets/hobbies.svg" alt="Cycling / Soccer / Solo Travel" width="288">
+<p align="center">
+  <img src="assets/hobbies.svg" alt="Cycling / Soccer / Solo Travel" width="450">
+</p>
