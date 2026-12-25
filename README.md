@@ -62,4 +62,4 @@
 
 ## Hobbies
 
-<img src="assets/hobbies.svg" alt="Cycling / Soccer / Solo Travel" width="100%">
+<img src="assets/hobbies.svg" alt="Cycling / Soccer / Solo Travel" width="224">
