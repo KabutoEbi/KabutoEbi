@@ -1,10 +1,10 @@
 <h1 align="center">KabutoEbi</h1>
 
-student at a college of technology
-
-Competitive programming in **C++** / App development with **Flutter**
-
-Outside of coding, I enjoy road cycling, soccer, and solo travel.
+<p align="center">
+  student at a college of National Institute of Technology<br>
+  Competitive programming in <strong>C++</strong> / App development with <strong>Flutter</strong><br>
+  Road cycling / Soccer / Solo travel
+</p>
 
 [Personal website ↗](https://kabutowebi.vercel.app/) · [All repositories ↗](https://github.com/KabutoEbi?tab=repositories)
 
