@@ -23,39 +23,39 @@
 
 <table>
   <tr>
-    <td width="36%"><strong>Languages</strong></td>
+    <td width="36%"><h3>Languages</h3></td>
     <td width="64%">
-      <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="30" height="30">
-      <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="30" height="30">
-      <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="30" height="30">
+      <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="40" height="40">
+      <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="40" height="40">
+      <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="40" height="40">
     </td>
   </tr>
   <tr>
-    <td><strong>Web &amp; Mobile</strong></td>
+    <td><h3>Web &amp; Mobile</h3></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="30" height="30">
-      <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="30" height="30">
+      <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="40" height="40">
+      <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="40" height="40">
     </td>
   </tr>
   <tr>
-    <td><strong>Backend</strong></td>
+    <td><h3>Backend</h3></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="30" height="30">
+      <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="40" height="40">
     </td>
   </tr>
   <tr>
-    <td><strong>Game Dev</strong></td>
+    <td><h3>Game Dev</h3></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=unity" alt="Unity" title="Unity" width="30" height="30">
+      <img src="https://skillicons.dev/icons?i=unity" alt="Unity" title="Unity" width="40" height="40">
     </td>
   </tr>
   <tr>
-    <td><strong>Dev Tools</strong></td>
+    <td><h3>Dev Tools</h3></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="30" height="30">
-      <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="30" height="30">
-      <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="30" height="30">
-      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/dark/codex-color.png" alt="Codex" title="Codex" width="30" height="30">
+      <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40">
+      <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
+      <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="40" height="40">
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/dark/codex-color.png" alt="Codex" title="Codex" width="40" height="40">
     </td>
   </tr>
 </table>
